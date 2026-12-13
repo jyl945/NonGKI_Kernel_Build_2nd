@@ -149,6 +149,7 @@ index 9d52df3..3fc4c7d 100644
 +	bool last_vma = false;
  
  	if (priv->rollup) {
+ 		rollup_mode = true;
 diff --git a/fs/readdir.c b/fs/readdir.c
 index aad77f4..d917464 100644
 --- a/fs/readdir.c
